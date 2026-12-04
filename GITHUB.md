@@ -26,7 +26,7 @@ No secrets are committed — `.env.local` is gitignored; only `.env.example` (pl
 3. From this folder:
    ```powershell
    cd "C:\Users\kadup\OneDrive\Documents\Default Project\siteforge-ai"
-   git remote add origin https://github.com/<YOUR_USERNAME>/siteforge-ai.git
+   git remote add origin https://github.com/PrathamKadu34/siteforge-ai.git
    git branch -M main
    git push -u origin main
    ```
@@ -37,7 +37,7 @@ No secrets are committed — `.env.local` is gitignored; only `.env.example` (pl
 Once pushed, anyone can clone it with:
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/siteforge-ai.git
+git clone https://github.com/PrathamKadu34/siteforge-ai.git
 cd siteforge-ai
 npm install
 copy .env.example .env.local
